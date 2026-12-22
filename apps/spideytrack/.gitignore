@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+.env*
+android/.gradle/
+android/local.properties
+ios/App/Pods/
