@@ -1,0 +1,6 @@
+{
+ "name":"spideytrack", "version":"0.1.0", "private":true, "type":"module",
+ "scripts":{"test":"node --test tests/*.test.mjs","check":"node --check www/app.js && node --check www/core.js && node --check www/sw.js","serve":"python3 -m http.server 8080 --directory www","native:sync":"cap sync","android":"cap open android","ios":"cap open ios"},
+ "dependencies":{"@capacitor/core":"^8.0.0","@capacitor/android":"^8.0.0","@capacitor/ios":"^8.0.0"},
+ "devDependencies":{"@capacitor/cli":"^8.0.0"}, "engines":{"node":">=22"}
+}
